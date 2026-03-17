@@ -1,0 +1,19 @@
+# Core CV & Pose Estimation
+opencv-python>=4.5
+mediapipe>=0.10
+
+# Data & Computation
+numpy>=1.21
+pandas>=1.3
+openpyxl>=3.0            # Excel read/write for pandas
+
+# Machine Learning
+scikit-learn>=1.0
+imbalanced-learn>=0.10   # SMOTE + ImbPipeline
+torch>=1.10              # PyTorch ANN classifier
+joblib>=1.1              # Model serialisation
+
+# Visualisation
+matplotlib>=3.5
+seaborn>=0.12
+Pillow>=9.0              # GIF animation writer
